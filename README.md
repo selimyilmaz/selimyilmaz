@@ -8,7 +8,7 @@ Burada kişisel çalışmalarım var. Ayrıntılar ve teknik yazılarım **[seli
 
 | Uygulama | Ne yapar | Teknoloji |
 | :--- | :--- | :--- |
-| [SeeCORE](https://selimyilmaz.com/uygulamalar/seecore/) | Karşıdaki kişinin onayıyla uzaktan destek | C#, .NET 8, Swift, Flutter, WebRTC |
+| [PonteDesk](https://selimyilmaz.com/uygulamalar/pontedesk/) | Karşıdaki kişinin onayıyla uzaktan destek | C#, .NET 8, Swift, Flutter, WebRTC |
 | [SeeDIO Prime](https://selimyilmaz.com/uygulamalar/seedio-prime/) | Telefonda, televizyonda ve araçta canlı radyo | Flutter, Kotlin |
 | [SeeIBAN](https://selimyilmaz.com/uygulamalar/seeiban/) | IBAN’ı kamerayla okuma, doğrulama ve saklama | Flutter, ML Kit, SQLite |
 | [SeeMAP](https://selimyilmaz.com/uygulamalar/seemap/) | Konum defteri, araç ekranı desteğiyle | Flutter, Hive, Firebase |
